@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parallax Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Parallax Peaks</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#section1">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#section2">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#section3">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#section4">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Parallax Section 1 -->
+<div class="parallax" id="section1" style="background-image: url('https://picsum.photos/id/1018/1920/1080');">
+  <div class="overlay-text">
+    <h1>Welcome to Parallax Peaks</h1>
+    <p>Scroll down to explore</p>
+  </div>
+</div>
+
+<!-- Content Section -->
+<section class="content-section bg-light">
+  <div class="container py-5">
+    <h2 class="text-center mb-4">About Our Website</h2>
+    <p class="lead text-center">Parallax Peaks turns every scroll into an adventure, blending stunning landscapes with smooth, immersive motion. Explore nature’s beauty—one peak at a time.</p>
+  </div>
+</section>
+
+<!-- Parallax Section 2 -->
+<div class="parallax" id="section2" style="background-image: url('https://picsum.photos/id/1005/1920/1080');">
+  <div class="overlay-text">
+    <h1>About Us</h1>
+    <p>We’re a creative team passionate about merging design and nature. At Parallax Peaks, our mission is to craft visually stunning, interactive experiences that make you feel part of the landscape. With every project, we aim to inspire exploration, spark curiosity, and showcase the beauty of the world through the art of parallax scrolling.</p>
+  </div>
+</div>
+
+<!-- Gallery Section -->
+<section class="content-section">
+  <div class="container py-5">
+    <h2 class="text-center mb-4">Gallery</h2>
+    <div class="row g-4">
+      <div class="col-md-4"><img src="https://picsum.photos/500/300?random=1" class="img-fluid rounded shadow"></div>
+      <div class="col-md-4"><img src="https://picsum.photos/500/300?random=2" class="img-fluid rounded shadow"></div>
+      <div class="col-md-4"><img src="https://picsum.photos/500/300?random=3" class="img-fluid rounded shadow"></div>
+      <div class="col-md-4"><img src="https://picsum.photos/500/300?random=4" class="img-fluid rounded shadow"></div>
+      <div class="col-md-4"><img src="https://picsum.photos/500/300?random=5" class="img-fluid rounded shadow"></div>
+      <div class="col-md-4"><img src="https://picsum.photos/500/300?random=6" class="img-fluid rounded shadow"></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Parallax Section 3 -->
+<div class="parallax" id="section3" style="background-image: url('https://picsum.photos/id/1015/1920/1080');">
+  <div class="overlay-text">
+    <h1>Our Gallery</h1>
+    <p>Enjoy breathtaking views</p>
+  </div>
+</div>
+
+<!-- Contact Section -->
+<section class="content-section bg-light" id="section4">
+  <div class="container py-5">
+    <h2 class="text-center mb-4">Contact Us</h2>
+    <form class="mx-auto" style="max-width: 500px;">
+      <div class="mb-3">
+        <input type="text" class="form-control" placeholder="Your Name">
+      </div>
+      <div class="mb-3">
+        <input type="email" class="form-control" placeholder="Your Email">
+      </div>
+      <div class="mb-3">
+        <textarea class="form-control" rows="4" placeholder="Your Message"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary w-100">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<!-- Parallax Section 4 -->
+<div class="parallax" style="background-image: url('https://picsum.photos/id/1003/1920/1080');">
+  <div class="overlay-text">
+    <h1>Thank You</h1>
+    <p>Visit again soon</p>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer bg-dark text-light pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+      <!-- About -->
+      <div class="col-md-4 mb-3">
+        <h5>Parallax Peaks</h5>
+        <p>Experience stunning scrolling effects with modern web design.</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-3">
+        <h5>Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#section1" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="#section2" class="text-light text-decoration-none">About</a></li>
+          <li><a href="#section3" class="text-light text-decoration-none">Gallery</a></li>
+          <li><a href="#section4" class="text-light text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+      <div class="col-md-4 mb-3">
+        <h5>Follow Us</h5>
+        <a href="#" class="text-light me-3 fs-5"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-light me-3 fs-5"><i class="bi bi-twitter"></i></a>
+        <a href="#" class="text-light me-3 fs-5"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-light fs-5"><i class="bi bi-linkedin"></i></a>
+      </div>
+    </div>
+    <hr class="border-light">
+    <p class="text-center mb-0">&copy; 2025 Parallax Peaks. All Rights Reserved.</p>
+  </div>
+</footer>

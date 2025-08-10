@@ -1,0 +1,45 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.navbar {
+  z-index: 1000;
+}
+
+.parallax {
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  color: white;
+  text-align: center;
+}
+
+.overlay-text {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.content-section {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+}
+
+img {
+  transition: transform 0.3s ease-in-out;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
+
+.footer a:hover {
+  color: #0d6efd; /* Bootstrap primary color */
+}
